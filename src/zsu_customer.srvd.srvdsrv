@@ -1,0 +1,4 @@
+@EndUserText.label: 'SERVICE DEFINATION'
+define service ZSU_CUSTOMER {
+  expose ZCDS_CUSTOMER;
+}

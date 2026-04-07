@@ -1,0 +1,4 @@
+@EndUserText.label: 'SERVICE DEFINATION'
+define service ZSD_CDS {
+  expose ZSALESORDERHEADER_MODIFY;
+}

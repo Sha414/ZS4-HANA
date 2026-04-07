@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Defination for RAP'
+define service Z_SD_RAP {
+  expose ZCUSTOM_RAP;
+}

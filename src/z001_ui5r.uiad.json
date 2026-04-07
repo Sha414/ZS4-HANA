@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "sales"
+  },
+  "ui5AppDetails": {
+    "appId": "sales"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_059EA81E0284FEB3294FB9945A366B080DFC3D1A_TM",
+    "semanticObject": "Z001",
+    "action": "Z001",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_059EA81E0284FEB3294FB9945A366B080DFC3D1A_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "sales"
+      }
+    }
+  ]
+}

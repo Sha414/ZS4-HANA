@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service defination for customer table'
+define service ZSR_CUSTOMER_TABLE {
+  expose ZP_CUSROMER_TABLE;
+}

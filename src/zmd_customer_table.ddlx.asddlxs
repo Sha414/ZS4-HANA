@@ -1,0 +1,25 @@
+@Metadata.layer:#CORE
+annotate entity ZP_CUSROMER_TABLE
+    with 
+{
+ @EndUserText.label: 'Sales Order No'
+ Salesorder;
+ @EndUserText.label: 'Sales Order Item'
+ @UI.lineItem: [{position : 10  }]
+ SalesorderItem;
+ @EndUserText.label: 'Material'
+ @UI.lineItem: [{position : 20  }]
+ Material;
+ @EndUserText.label: 'Sales Unit'
+ @UI.lineItem: [{position : 30  }]
+ SalesUnit;
+ @EndUserText.label: 'Currency'
+ @UI.lineItem: [{position : 40  }]
+ Currency;
+ @EndUserText.label: 'SalesOrg'
+ @UI.lineItem: [{position : 50  }]
+ SalesOrg;
+ @EndUserText.label: 'DistrChannel'
+ @UI.lineItem: [{position : 60  }]
+ DistrChannel;
+}

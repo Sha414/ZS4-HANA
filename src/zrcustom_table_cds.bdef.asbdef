@@ -1,0 +1,15 @@
+managed implementation in class zbp_rcustom_table_cds unique;
+strict ( 2 );
+
+define behavior for ZRCustom_table_CDS //alias <alias_name>
+persistent table zcustom_table
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly  ) Salesorder;
+
+}

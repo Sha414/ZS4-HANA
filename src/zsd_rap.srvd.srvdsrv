@@ -1,0 +1,4 @@
+@EndUserText.label: 'RAP'
+define service ZSD_RAP {
+  expose ZC_RAP_Sales;
+}
